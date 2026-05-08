@@ -6,13 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A7583D592EF080F1005A4E18 /* MyLibrary in Frameworks */ = {isa = PBXBuildFile; productRef = A7583D582EF080F1005A4E18 /* MyLibrary */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A7583D472EF08005005A4E18 /* SampleApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SampleApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A7583D562EF080D3005A4E18 /* Exceptions for "SampleApp" folder in "SampleApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				MyLibrary,
+			);
+			target = A7583D462EF08005005A4E18 /* SampleApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A7583D492EF08005005A4E18 /* SampleApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A7583D562EF080D3005A4E18 /* Exceptions for "SampleApp" folder in "SampleApp" target */,
+			);
 			path = SampleApp;
 			sourceTree = "<group>";
 		};
@@ -23,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A7583D592EF080F1005A4E18 /* MyLibrary in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +51,7 @@
 			isa = PBXGroup;
 			children = (
 				A7583D492EF08005005A4E18 /* SampleApp */,
+				A7583D572EF080F1005A4E18 /* Frameworks */,
 				A7583D482EF08005005A4E18 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +62,13 @@
 				A7583D472EF08005005A4E18 /* SampleApp.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A7583D572EF080F1005A4E18 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +91,7 @@
 			);
 			name = SampleApp;
 			packageProductDependencies = (
+				A7583D582EF080F1005A4E18 /* MyLibrary */,
 			);
 			productName = SampleApp;
 			productReference = A7583D472EF08005005A4E18 /* SampleApp.app */;
@@ -254,6 +281,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SampleApp-Info.plist";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -298,6 +326,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SampleApp-Info.plist";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -351,6 +380,13 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A7583D582EF080F1005A4E18 /* MyLibrary */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MyLibrary;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A7583D3F2EF08005005A4E18 /* Project object */;
 }

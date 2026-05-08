@@ -1,14 +1,15 @@
-//
-//  SampleAppApp.swift
-//  SampleApp
-//
-//  Created by Júlio Santos on 15.12.25.
-//
-
 import SwiftUI
+import MyLibrary
 
 @main
 struct SampleAppApp: App {
+
+    init() {
+        // Boot the Google Mobile Ads SDK once at process start. Adapter
+        // status is logged in DEBUG builds; see GAMInitializer.
+        GAMInitializer.start()
+    }
+
     var body: some Scene {
         WindowGroup {
             ContentView()
